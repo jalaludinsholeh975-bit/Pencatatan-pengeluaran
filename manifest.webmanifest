@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "RuangSaldo — Keuangan Pribadi",
+  "short_name": "RuangSaldo",
+  "description": "Aplikasi pencatatan keuangan pribadi offline.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f6f4",
+  "theme_color": "#145c4b",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
